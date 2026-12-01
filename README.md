@@ -82,9 +82,11 @@ I am a **Data Engineer** based in **Bangalore, India**, with **4+ years of produ
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AKSHAIGOWDA&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AKSHAIGOWDA&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117)
+![Profile Details & Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKSHAIGOWDA&theme=github_dark)
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AKSHAIGOWDA&theme=github-compact&hide_border=true&bg_color=0D1117)](https://github.com/AKSHAIGOWDA)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AKSHAIGOWDA&theme=github_dark)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AKSHAIGOWDA&theme=github_dark)
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=AKSHAIGOWDA&theme=github-dark-blue&hide_border=true)](https://github.com/AKSHAIGOWDA)
 
 </div>
