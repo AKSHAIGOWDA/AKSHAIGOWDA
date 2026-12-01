@@ -4,8 +4,8 @@
 
 **Data Engineer | GCP | Python | SQL | BigQuery | Apache Airflow | AI/ML**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/AKSHAIGOWDA/akshai-portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-akshai--narayanappa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshai-narayanappa)
+[![Portfolio](https://img.shields.io/badge/Portfolio-akshai--narayanappa.netlify.app-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://akshai-narayanappa.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-AKSHAIGOWDA-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AKSHAIGOWDA)
 
 </div>
@@ -14,9 +14,9 @@
 
 ## About Me
 
-I am a **Data Engineer** experienced in designing, building, and maintaining production data pipelines, cloud data platforms, ETL/ELT workflows, enterprise data migrations, and workflow automation on **Google Cloud Platform (GCP)**.
+I am a **Data Engineer** based in **Bangalore, India**, with **4+ years of production experience** designing, building, and maintaining data pipelines, cloud data platforms, ETL/ELT workflows, enterprise data migrations, and automation on **Google Cloud Platform (GCP)** (currently at **Prodapt Solutions**).
 
-- **Core Focus:** Scalable batch & incremental pipelines, data warehousing, query performance tuning, schema/data migration, and automated reconciliation.
+- **Core Focus:** Scalable batch & incremental pipelines (BigQuery, Cloud Spanner, Dataflow, Apache Airflow), legacy-to-cloud migrations (Hive SQL / Oracle / Teradata → BigQuery), query performance & cost optimization, and automated reconciliation.
 - **Expanding Into:** PySpark, dbt, Terraform, Generative AI, Agentic AI workflows, and AI-powered Data Engineering.
 
 ---
